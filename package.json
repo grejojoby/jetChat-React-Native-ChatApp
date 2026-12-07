@@ -32,5 +32,8 @@
     "@babel/core": "^7.9.0",
     "gh-pages": "^3.2.3"
   },
-  "private": true
+  "private": true,
+  "resolutions": {
+    "websocket-driver": "0.8.1"
+  }
 }
